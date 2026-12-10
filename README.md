@@ -137,3 +137,13 @@ python plots.py
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
+## Statistical interpretation
+
+Goodness-of-fit tests assess whether the simulated samples provide sufficient evidence to reject the specified theoretical distributions.
+
+Failure to reject the null hypothesis does not prove that a distribution is correct.
+
+The reported convergence rates and pricing errors are empirical results obtained under the documented simulation settings.
+
+This project is intended for scientific computing and quantitative modeling demonstrations.
